@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cecilia's Scent Sanctuary</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+    <div class="perfume-frame">
+        <h1 class="site-title">Cecilia's Scent Sanctuary</h1>
+    </div>
+    <nav aria-label="Main navigation">
+            <a href="#bestsellers">Best Sellers</a>
+            <a href="#promotions">Promotions</a>
+            <a href="#usp">Why Choose Us?</a>
+            <a href="products.html">Products</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact</a>
+            <a href="faq.html">FAQ</a>
+            <a href="testimonials.html">Testimonials</a>
+            <button id="cartBtn" aria-label="View cart" class="cart-btn">
+                <span class="cart-icon">🛒</span>
+                <span id="cartCount" class="cart-count">0</span>
+            </button>
+        </nav>
+    </div>
+    </header>
+    <main>
+    <!-- Cart Modal Structure -->
+    <div id="cartModal" class="modal" style="display:none;">
+        <div class="modal-content">
+            <span class="close-cart-modal" tabindex="0">&times;</span>
+            <h2>Your Cart</h2>
+            <div id="cartItems"></div>
+            <div id="cartTotal" style="margin-top:1rem;font-weight:bold;"></div>
+            <a href="pay.html" class="shop-btn" id="checkoutBtn" style="margin-top:1.5rem;display:inline-block;">Checkout</a>
+        </div>
+    </div>
+        <section id="hero">
+            <div class="hero-content">
+                <h2>Discover Your Signature Scent</h2>
+                <p>Exclusive perfumes curated for every personality.</p>
+                <a href="products.html" class="shop-btn">Shop Now</a>
+            </div>
+            <div class="hero-image">
+                <img src="https://images.pexels.com/photos/965989/pexels-photo-965989.jpeg?auto=compress&w=600&q=80" alt="Assorted perfume bottles on display">
+            </div>
+        </section>
+        <section id="bestsellers">
+            <h2>Best Sellers</h2>
+            <div class="products">
+                <div class="product-card">
+                    <img src="https://images.pexels.com/photos/965989/pexels-photo-965989.jpeg?auto=compress&w=400&q=80" alt="Amber Allure Perfume">
+                    <h3>Amber Allure</h3>
+                    <p>Warm, spicy, and unforgettable.</p>
+                    <span class="price">$59.99</span>
+                        <a class="add-to-cart-btn" href="pay.html?product=Amber%20Allure" aria-label="Add Amber Allure to cart and proceed to checkout">Add to Cart</a>
+                </div>
+                <div class="product-card">
+                    <img src="https://images.pexels.com/photos/461428/pexels-photo-461428.jpeg?auto=compress&w=400&q=80" alt="Floral Fantasy Perfume">
+                    <h3>Floral Fantasy</h3>
+                    <p>Fresh blooms in every spritz.</p>
+                    <span class="price">$49.99</span>
+                        <a class="add-to-cart-btn" href="pay.html?product=Floral%20Fantasy" aria-label="Add Floral Fantasy to cart and proceed to checkout">Add to Cart</a>
+                </div>
+                <div class="product-card">
+                    <img src="https://images.pexels.com/photos/965981/pexels-photo-965981.jpeg?auto=compress&w=400&q=80" alt="Citrus Charm Perfume">
+                    <h3>Citrus Charm</h3>
+                    <p>Bright, zesty, and energetic.</p>
+                    <span class="price">$54.99</span>
+                        <a class="add-to-cart-btn" href="pay.html?product=Citrus%20Charm" aria-label="Add Citrus Charm to cart and proceed to checkout">Add to Cart</a>
+                </div>
+                <div class="product-card">
+                    <img src="https://images.pexels.com/photos/965982/pexels-photo-965982.jpeg?auto=compress&w=400&q=80" alt="Vanilla Velvet Perfume">
+                    <h3>Vanilla Velvet</h3>
+                    <p>Sweet, creamy, and comforting.</p>
+                    <span class="price">$57.99</span>
+                        <a class="add-to-cart-btn" href="pay.html?product=Vanilla%20Velvet" aria-label="Add Vanilla Velvet to cart and proceed to checkout">Add to Cart</a>
+                </div>
+                <div class="product-card">
+                    <img src="https://images.pexels.com/photos/965983/pexels-photo-965983.jpeg?auto=compress&w=400&q=80" alt="Ocean Mist Perfume">
+                    <h3>Ocean Mist</h3>
+                    <p>Fresh, aquatic, and invigorating.</p>
+                    <span class="price">$52.99</span>
+                        <a class="add-to-cart-btn" href="pay.html?product=Ocean%20Mist" aria-label="Add Ocean Mist to cart and proceed to checkout">Add to Cart</a>
+                </div>
+                <div class="product-card">
+                    <img src="https://images.pexels.com/photos/965984/pexels-photo-965984.jpeg?auto=compress&w=400&q=80" alt="Rose Reverie Perfume">
+                    <h3>Rose Reverie</h3>
+                    <p>Romantic, floral, and timeless.</p>
+                    <span class="price">$61.99</span>
+                        <a class="add-to-cart-btn" href="pay.html?product=Rose%20Reverie" aria-label="Add Rose Reverie to cart and proceed to checkout">Add to Cart</a>
+                </div>
+                </div>
+            </div>
+        </section>
+        <section id="promotions">
+            <h2>Special Promotions</h2>
+            <p><strong>Buy 1 Get 1 Free</strong> on select fragrances! Limited time only.</p>
+            <p>Free shipping on orders over $75.</p>
+        </section>
+        <section id="usp">
+            <h2>Why Choose Cecilia's?</h2>
+            <ul>
+                <li>Handpicked, premium ingredients for lasting scents</li>
+                <li>Eco-friendly packaging and cruelty-free products</li>
+                <li>Personalized recommendations for every customer</li>
+                <li>100% satisfaction guarantee</li>
+            </ul>
+        </section>
+    </main>
+    <footer>
+    &copy; 2025 Cecilia's Scent Sanctuary. All rights reserved.
+    </footer>
+</body>
+<script>
+// Back to top button
+const backToTop = document.getElementById('backToTop');
+window.onscroll = function() {
+    if (document.body.scrollTop > 200 || document.documentElement.scrollTop > 200) {
+        backToTop.style.display = 'block';
+    } else {
+        backToTop.style.display = 'none';
+    }
+};
+backToTop.onclick = function() {
+    window.scrollTo({top: 0, behavior: 'smooth'});
+};
+
+// Cart logic for homepage
+function getCart() {
+    return JSON.parse(localStorage.getItem('cart') || '[]');
+}
+function setCart(cart) {
+    localStorage.setItem('cart', JSON.stringify(cart));
+}
+function updateCartCount() {
+    const cart = getCart();
+    document.getElementById('cartCount').textContent = cart.length;
+}
+function renderCartModal() {
+    const cart = getCart();
+    const cartItems = document.getElementById('cartItems');
+    const cartTotal = document.getElementById('cartTotal');
+    if (cart.length === 0) {
+        cartItems.innerHTML = '<p>Your cart is empty.</p>';
+        cartTotal.textContent = '';
+        document.getElementById('checkoutBtn').style.display = 'none';
+        return;
+    }
+    let total = 0;
+    cartItems.innerHTML = cart.map((item, i) => {
+        total += parseFloat(item.price.replace('$',''));
+        return `<div style='margin-bottom:1rem;display:flex;align-items:center;gap:1rem;'>
+            <img src='${item.img}' alt='${item.name}' style='width:48px;height:60px;border-radius:8px;'>
+            <div style='flex:1;'>
+                <strong>${item.name}</strong><br>
+                <span>${item.price}</span>
+            </div>
+            <button onclick='removeFromCart(${i})' aria-label='Remove ${item.name} from cart' style='background:#fff;color:#b48a78;border:1px solid #b48a78;border-radius:50%;width:28px;height:28px;font-size:1.1rem;cursor:pointer;'>&times;</button>
+        </div>`;
+    }).join('');
+    cartTotal.textContent = 'Total: $' + total.toFixed(2);
+    document.getElementById('checkoutBtn').style.display = 'inline-block';
+}
+function removeFromCart(idx) {
+    let cart = getCart();
+    cart.splice(idx, 1);
+    setCart(cart);
+    updateCartCount();
+    renderCartModal();
+}
+window.removeFromCart = removeFromCart;
+document.getElementById('cartBtn').onclick = function() {
+    renderCartModal();
+    document.getElementById('cartModal').style.display = 'block';
+    document.querySelector('.close-cart-modal').focus();
+};
+document.querySelector('.close-cart-modal').onclick = function() {
+    document.getElementById('cartModal').style.display = 'none';
+};
+document.querySelector('.close-cart-modal').addEventListener('keydown', function(e) {
+    if (e.key === 'Enter' || e.key === ' ') document.getElementById('cartModal').style.display = 'none';
+});
+window.onclick = function(event) {
+    if (event.target == document.getElementById('cartModal')) document.getElementById('cartModal').style.display = 'none';
+};
+updateCartCount();
+</script>
+</html>
